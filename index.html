@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMania - Trivia Quiz</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="header">
+            <div class="logo">🧠 QuizMania</div>
+            <div class="score-display">Score: <span id="score">0</span>/<span id="total">10</span></div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress"></div>
+            </div>
+        </div>
+
+        <div class="quiz-section" id="quizSection">
+            <div class="question-container">
+                <div class="question-text" id="questionText"></div>
+            </div>
+            
+            <div class="answers-container" id="answersContainer"></div>
+            
+            <button class="next-btn" id="nextBtn" onclick="nextQuestion()" disabled>Next Question</button>
+        </div>
+
+        <div class="results-container" id="resultsContainer">
+            <h2>Quiz Complete! 🎉</h2>
+            <div class="final-score" id="finalScore"></div>
+            <div id="resultMessage"></div>
+            <button class="restart-btn" onclick="restartQuiz()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
